@@ -1,1 +1,6 @@
 # A3GQS_202602
+
+## MEMBROS
+### DANIEL
+### EDUARDA
+### DANIELY
